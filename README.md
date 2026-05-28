@@ -15,7 +15,7 @@ This repository contains the automated tests for the top 5 test cases from [Auto
 The tests are written in Playwright and can be run using the following command:
 
 ```bash
-pnpm dlx playwright test tests/automation-exercise.spec.ts --project=chromium
+npx playwright test tests/automation-exercise.spec.ts --project=chromium
 ```
 
 ### Test Results
@@ -37,5 +37,5 @@ OPENROUTER_API_KEY=your_api_key_here
 Then run the Passmark test:
 
 ```bash
-pnpm dlx playwright test tests/passmark.spec.ts --project=chromium
+npx playwright test tests/passmark.spec.ts --project=chromium
 ```
